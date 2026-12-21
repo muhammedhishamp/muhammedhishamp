@@ -48,7 +48,6 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 ### 👨‍💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
@@ -122,6 +121,44 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 
 ---
 
+## 📂 Featured Repositories
+
+🚀 **Hands-on projects and implementations across QA Automation, Backend Testing, AI Quality Engineering, and Performance Testing.**
+
+### 🧪 QA Automation & Backend Testing
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🔹 Python Automation Framework | Reusable automation framework with fixtures, Page Object Model, data-driven testing and reporting. | Python, PyTest, Selenium |
+| 🔹 Playwright Automation | End-to-end UI automation with reusable components and cross-browser testing. | Python, Playwright, PyTest |
+| 🔹 REST API Automation Framework | API automation covering CRUD operations, authentication, response validation and negative testing. | Python, PyTest, Requests |
+| 🔹 SQL & Database Testing | Database validation, SQL queries, data integrity and backend testing scenarios. | SQL, IBM Db2 |
+
+### 🤖 AI & LLM Quality Engineering
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🔹 AI Agent Testing & Evaluation | Evaluating AI agents for response quality, reasoning, tool correctness and task completion. | Python, DeepEval, LangGraph |
+| 🔹 RAG Evaluation Framework | Evaluating RAG pipelines using faithfulness, contextual precision, contextual recall and answer relevancy. | Python, DeepEval, LangChain |
+| 🔹 LLM Red Teaming | Testing AI applications against adversarial prompts, vulnerabilities and unsafe responses. | Python, LLM Evaluation |
+
+### ⚡ Performance Testing
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🔹 API Performance Testing | Load, stress and endurance testing of backend APIs with performance metrics and analysis. | Apache JMeter, REST API |
+
+### ☁️ DevOps & CI/CD Automation
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| 🔹 CI/CD Test Automation | Integrating automated test execution into CI/CD pipelines. | Jenkins, Tekton, GitHub Actions |
+| 🔹 Kubernetes & OpenShift Testing | Infrastructure validation, deployment testing and workload automation. | Kubernetes, OpenShift, Python |
+
+> 📌 Repository links and project implementations will be added as they become available.
+
+---
+
 ## 📜 Certifications
 
 - 🏅 ISTQB Certified Tester Foundation Level (CTFL) v4.0 — Passed
@@ -141,8 +178,8 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=muhammedhishamp&show_icons=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Stats" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=muhammedhishamp&layout=compact&theme=github_dark&hide_border=true" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=muhammedhishamp&show_icons=true&theme=github_dark&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammedhishamp&layout=compact&theme=github_dark&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
 <p align="center">
