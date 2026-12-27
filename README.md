@@ -38,8 +38,8 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammedhishamp)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Muhammed.Hisham.P@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/muhammedhishamp)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=microsoftoutlook)](mailto:Muhammed.Hisham.P@outlook.com)
 
 ---
 
@@ -48,6 +48,7 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 ### 👨‍💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
@@ -55,42 +56,42 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![PyTest](https://img.shields.io/badge/PyTest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
-![TestComplete](https://img.shields.io/badge/TestComplete-6B46C1?style=for-the-badge)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![TestComplete](https://img.shields.io/badge/TestComplete-6B4EFF?style=for-the-badge)
 ![WebdriverIO](https://img.shields.io/badge/WebdriverIO-EA5906?style=for-the-badge&logo=webdriverio&logoColor=white)
 
 ### 🤖 AI & Agent Testing
 
-![DeepEval](https://img.shields.io/badge/DeepEval-8A2BE2?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-333333?style=for-the-badge&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-555555?style=for-the-badge)
+![DeepEval](https://img.shields.io/badge/DeepEval-6C47FF?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-4B8BBE?style=for-the-badge)
+![MCP](https://img.shields.io/badge/MCP-444444?style=for-the-badge)
 
 ### 🔗 API & Database Testing
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![REST Assured](https://img.shields.io/badge/REST_Assured-43A047?style=for-the-badge)
-![IBM Db2](https://img.shields.io/badge/IBM_Db2-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
+![REST Assured](https://img.shields.io/badge/REST--Assured-398D44?style=for-the-badge)
+![IBM Db2](https://img.shields.io/badge/IBM%20Db2-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### ⚡ Performance Testing
 
-![Apache JMeter](https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
+![JMeter](https://img.shields.io/badge/Apache%20JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white)
 
 ### ☁️ DevOps, CI/CD & Cloud
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Tekton](https://img.shields.io/badge/Tekton-FD495C?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhatopenshift&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![IBM Cloud](https://img.shields.io/badge/IBM_Cloud-1261FE?style=for-the-badge&logo=ibmcloud&logoColor=white)
+![IBM Cloud](https://img.shields.io/badge/IBM%20Cloud-1261FE?style=for-the-badge&logo=ibmcloud&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
@@ -98,23 +99,27 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 ## 🚀 Projects & Areas of Interest
 
 🧪 **Python QA Automation Framework**
+
 - Selenium and PyTest-based automation.
 - Page Object Model and reusable test utilities.
 - Data-driven testing and reporting.
 
 🤖 **AI Agent Testing & Evaluation**
+
 - LLM evaluation using DeepEval.
 - Answer Correctness and Answer Relevancy.
 - Tool Correctness and Task Completion.
 - Conversational AI evaluation.
 
 📚 **RAG Application Testing**
+
 - Retrieval evaluation.
 - Contextual Precision and Recall.
 - Faithfulness and Answer Relevancy.
 - RAG pipeline validation.
 
 ⚡ **Performance Testing**
+
 - Apache JMeter performance testing.
 - Load and scalability testing.
 - Performance metrics and bottleneck analysis.
@@ -123,39 +128,27 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 
 ## 📂 Featured Repositories
 
-🚀 **Hands-on projects and implementations across QA Automation, Backend Testing, AI Quality Engineering, and Performance Testing.**
+A selection of my hands-on projects across API automation, web applications, and software development.
 
 ### 🧪 QA Automation & Backend Testing
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| 🔹 Python Automation Framework | Reusable automation framework with fixtures, Page Object Model, data-driven testing and reporting. | Python, PyTest, Selenium |
-| 🔹 Playwright Automation | End-to-end UI automation with reusable components and cross-browser testing. | Python, Playwright, PyTest |
-| 🔹 REST API Automation Framework | API automation covering CRUD operations, authentication, response validation and negative testing. | Python, PyTest, Requests |
-| 🔹 SQL & Database Testing | Database validation, SQL queries, data integrity and backend testing scenarios. | SQL, IBM Db2 |
+| [Python Pytest API Automation](https://github.com/muhammedhishamp/python-pytest-api-automation) | REST API automation framework for an Event Management application. Includes reusable API clients, authentication management, fixtures, parameterization, dynamic test data, parallel execution, and HTML reporting. | Python, Pytest, Requests, Faker |
+| [Django Chatbot](https://github.com/muhammedhishamp/DjangoChatbot) | Django-based chatbot project demonstrating real-time communication using Django Channels and WebSockets. | Python, Django, Django Channels, WebSockets |
+
+### 🌐 Web Application Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| [Gym Management](https://github.com/muhammedhishamp/Gym-Managment) | Gym management application project. | See repository |
+| [Online Diary](https://github.com/muhammedhishamp/diary) | Online diary application with user registration and login, including Facebook and Google social authentication. | See repository |
 
 ### 🤖 AI & LLM Quality Engineering
 
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🔹 AI Agent Testing & Evaluation | Evaluating AI agents for response quality, reasoning, tool correctness and task completion. | Python, DeepEval, LangGraph |
-| 🔹 RAG Evaluation Framework | Evaluating RAG pipelines using faithfulness, contextual precision, contextual recall and answer relevancy. | Python, DeepEval, LangChain |
-| 🔹 LLM Red Teaming | Testing AI applications against adversarial prompts, vulnerabilities and unsafe responses. | Python, LLM Evaluation |
-
-### ⚡ Performance Testing
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🔹 API Performance Testing | Load, stress and endurance testing of backend APIs with performance metrics and analysis. | Apache JMeter, REST API |
-
-### ☁️ DevOps & CI/CD Automation
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| 🔹 CI/CD Test Automation | Integrating automated test execution into CI/CD pipelines. | Jenkins, Tekton, GitHub Actions |
-| 🔹 Kubernetes & OpenShift Testing | Infrastructure validation, deployment testing and workload automation. | Kubernetes, OpenShift, Python |
-
-> 📌 Repository links and project implementations will be added as they become available.
+- AI Agent Testing & Evaluation — evaluating AI agents for response quality, reasoning, tool correctness, and task completion.
+- RAG Evaluation — exploring faithfulness, contextual precision, contextual recall, and answer relevancy.
+- LLM Red Teaming — exploring adversarial prompts, AI vulnerabilities, and unsafe responses.
 
 ---
 
@@ -169,9 +162,9 @@ I enjoy turning complex real-world testing challenges into reusable automation f
 
 ## 🌍 Languages
 
-![English](https://img.shields.io/badge/English-0077B5?style=for-the-badge)
-![Arabic](https://img.shields.io/badge/Arabic-228B22?style=for-the-badge)
-![Hindi](https://img.shields.io/badge/Hindi-FF9933?style=for-the-badge)
+- English
+- Arabic
+- Hindi
 
 ---
 
